@@ -1,0 +1,17 @@
+clip,song,offset_seconds,signal,mse,log_spectral_distance_db,spectral_convergence
+0,train/Traffic Experiment - Sirens/mixture.wav,15,degraded,8.745200230084264e-06,57.55002404103945,0.012886481432524766
+0,train/Traffic Experiment - Sirens/mixture.wav,15,reconstructed,8.106990704721391e-06,10.066367512124422,0.01051705652610264
+1,train/Traffic Experiment - Sirens/mixture.wav,30,degraded,8.41434314498831e-06,61.88605061563284,0.017215139023871697
+1,train/Traffic Experiment - Sirens/mixture.wav,30,reconstructed,7.037292086218871e-06,8.486449806720982,0.014188577539187475
+2,train/Traffic Experiment - Sirens/mixture.wav,45,degraded,1.332143682928176e-06,57.303958905776,0.006486383791802922
+2,train/Traffic Experiment - Sirens/mixture.wav,45,reconstructed,4.214467858128384e-06,12.956772622955471,0.01454765411066255
+3,train/Traffic Experiment - Sirens/mixture.wav,60,degraded,9.68171422083173e-05,69.04140704693857,0.08862799120257595
+3,train/Traffic Experiment - Sirens/mixture.wav,60,reconstructed,0.00010492060887135152,8.262392444709892,0.07285090260093968
+4,train/Phre The Eon - Everybody's Falling Apart/mixture.wav,15,degraded,9.898460783395778e-05,76.50823537926985,0.08590090779166976
+4,train/Phre The Eon - Everybody's Falling Apart/mixture.wav,15,reconstructed,0.00010130656626398908,14.285433580231825,0.07838041100842714
+5,train/Phre The Eon - Everybody's Falling Apart/mixture.wav,30,degraded,0.00035738599621390634,81.3666828586938,0.38674884050779496
+5,train/Phre The Eon - Everybody's Falling Apart/mixture.wav,30,reconstructed,0.00035945041085560776,19.82019980877761,0.37437366387512105
+6,train/Phre The Eon - Everybody's Falling Apart/mixture.wav,45,degraded,2.5432959661865203e-06,63.44561489994041,0.01975833882055731
+6,train/Phre The Eon - Everybody's Falling Apart/mixture.wav,45,reconstructed,5.023274773922592e-06,9.463428034668109,0.01792535008420625
+7,train/Phre The Eon - Everybody's Falling Apart/mixture.wav,60,degraded,2.015612391519376e-05,63.165626686766934,0.02405879086451955
+7,train/Phre The Eon - Everybody's Falling Apart/mixture.wav,60,reconstructed,2.502724782446463e-05,7.700360751748108,0.01856784839917497

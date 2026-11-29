@@ -1,0 +1,22 @@
+{
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch_version": "2.13.0+cu132",
+  "nanogpt_revision": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+  "world_size": 1,
+  "global_batch": 32,
+  "updates": 10000,
+  "warmup_updates": 50,
+  "measured_training_seconds": 56.221815836033784,
+  "mean_step_ms": 5.650433752365204,
+  "clips_per_second": 5663.282042127329,
+  "training_seconds_including_warmup": 57.02640475402586,
+  "peak_allocated_gib_after_warmup": 0.23726272583007812,
+  "train_clips": 986,
+  "validation_clips": 8,
+  "validation_baseline_mse": 7.429736433550715e-05,
+  "validation_reconstruction_mse": 7.65475706430152e-05,
+  "validation_low_band_mse": 1.391840568461326e-17,
+  "validation_improvement_percent": -3.0286488997735006,
+  "residual_scale": 0.006188108120113611,
+  "condition_scale": 0.12382844090461731
+}

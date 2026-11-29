@@ -1,0 +1,390 @@
+{
+  "mode": "study",
+  "metric": "Frechet distance on unit-normalized CLAP projected audio embeddings",
+  "embedding_model": "laion/clap-htsat-unfused",
+  "embedding_revision": "8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a",
+  "embedding_dimension": 512,
+  "checkpoint_selection": {
+    "checkpoint": "runs/capacity_62048873_L8_W512_seed46/checkpoint.pt",
+    "validation_mse": 7.445804658345878e-05,
+    "updates": 10000,
+    "selection_source": "runs/capacity_62048873_L8_W512_seed46/metrics.json",
+    "selection_rule": "Lowest recorded aggregate validation waveform MSE",
+    "test_data_used_for_selection": false
+  },
+  "checkpoint_sha256": "641af040340ac00efebe26ef1f36959c4c79bbb260c28accec9da34a8d31f644",
+  "script_sha256": "312de8ba28475085198c42fdd9bbca6dec0d109167a228bb7a128f4d72f0e72a",
+  "torch": "2.13.0+cu132",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "songs": 50,
+  "seconds_per_song": 10,
+  "channel": "left",
+  "diffusion_steps": 100,
+  "block_samples": 8192,
+  "reference_self_distance": 2.220446049250313e-16,
+  "degraded_clap_fad": 0.1368798042716638,
+  "reconstructed_clap_fad": 0.06268085102252308,
+  "clip_metrics": [
+    {
+      "song": "test/AM Contra - Heart Peripheral/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1234,
+      "degraded_mse": 6.782611579379728e-05,
+      "reconstructed_mse": 6.848181646482458e-05
+    },
+    {
+      "song": "test/Al James - Schoolboy Facination/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1235,
+      "degraded_mse": 0.00010130290398475183,
+      "reconstructed_mse": 0.00010181844309294795
+    },
+    {
+      "song": "test/Angels In Amplifiers - I'm Alright/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1236,
+      "degraded_mse": 9.233943035205519e-05,
+      "reconstructed_mse": 9.281620388615454e-05
+    },
+    {
+      "song": "test/Arise - Run Run Run/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1237,
+      "degraded_mse": 2.350906766924933e-05,
+      "reconstructed_mse": 2.4282924812402408e-05
+    },
+    {
+      "song": "test/BKS - Bulldozer/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1238,
+      "degraded_mse": 1.2173230597999285e-05,
+      "reconstructed_mse": 1.262363340853208e-05
+    },
+    {
+      "song": "test/BKS - Too Much/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1239,
+      "degraded_mse": 0.00018673044595068835,
+      "reconstructed_mse": 0.00018709798614995843
+    },
+    {
+      "song": "test/Ben Carrigan - We'll Talk About It All Tonight/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1240,
+      "degraded_mse": 6.70433741907877e-06,
+      "reconstructed_mse": 7.174905416934587e-06
+    },
+    {
+      "song": "test/Bobby Nobody - Stitch Up/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1241,
+      "degraded_mse": 1.8448947306613886e-05,
+      "reconstructed_mse": 1.8940378871130505e-05
+    },
+    {
+      "song": "test/Buitraker - Revo X/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1242,
+      "degraded_mse": 2.6462389537774135e-06,
+      "reconstructed_mse": 2.931588433863537e-06
+    },
+    {
+      "song": "test/Carlos Gonzalez - A Place For Us/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1243,
+      "degraded_mse": 8.705014071726118e-07,
+      "reconstructed_mse": 1.6706039267557262e-06
+    },
+    {
+      "song": "test/Cristina Vane - So Easy/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1244,
+      "degraded_mse": 1.2867532126038182e-05,
+      "reconstructed_mse": 1.3326226740286986e-05
+    },
+    {
+      "song": "test/Detsky Sad - Walkie Talkie/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1245,
+      "degraded_mse": 3.783957968405039e-05,
+      "reconstructed_mse": 3.837160964257674e-05
+    },
+    {
+      "song": "test/Enda Reilly - Cur An Long Ag Seol/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1246,
+      "degraded_mse": 8.05244455535356e-06,
+      "reconstructed_mse": 8.537573277736847e-06
+    },
+    {
+      "song": "test/Forkupines - Semantics/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1247,
+      "degraded_mse": 6.186917830698689e-05,
+      "reconstructed_mse": 6.265520081231456e-05
+    },
+    {
+      "song": "test/Georgia Wonder - Siren/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1248,
+      "degraded_mse": 0.0003568747699728613,
+      "reconstructed_mse": 0.00035744048568223775
+    },
+    {
+      "song": "test/Girls Under Glass - We Feel Alright/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1249,
+      "degraded_mse": 4.4676139442110064e-05,
+      "reconstructed_mse": 4.596484096080554e-05
+    },
+    {
+      "song": "test/Hollow Ground - Ill Fate/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1250,
+      "degraded_mse": 1.1119230323984824e-05,
+      "reconstructed_mse": 1.1552712414474952e-05
+    },
+    {
+      "song": "test/James Elder & Mark M Thompson - The English Actor/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1251,
+      "degraded_mse": 1.1375808220874507e-06,
+      "reconstructed_mse": 1.4807056639406478e-06
+    },
+    {
+      "song": "test/Juliet's Rescue - Heartbeats/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1252,
+      "degraded_mse": 5.4550096763246664e-05,
+      "reconstructed_mse": 5.514421636646317e-05
+    },
+    {
+      "song": "test/Little Chicago's Finest - My Own/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1253,
+      "degraded_mse": 0.005767313132038395,
+      "reconstructed_mse": 0.005767991118442287
+    },
+    {
+      "song": "test/Louis Cressy Band - Good Time/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1254,
+      "degraded_mse": 1.2538505549219347e-05,
+      "reconstructed_mse": 1.2945539217347543e-05
+    },
+    {
+      "song": "test/Lyndsey Ollard - Catching Up/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1255,
+      "degraded_mse": 4.0002301104103496e-07,
+      "reconstructed_mse": 1.2081366200734142e-06
+    },
+    {
+      "song": "test/M.E.R.C. Music - Knockout/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1256,
+      "degraded_mse": 2.708465484517291e-06,
+      "reconstructed_mse": 3.0828928505392854e-06
+    },
+    {
+      "song": "test/Moosmusic - Big Dummy Shake/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1257,
+      "degraded_mse": 0.00023433643527397322,
+      "reconstructed_mse": 0.00023506577619927314
+    },
+    {
+      "song": "test/Motor Tapes - Shore/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1258,
+      "degraded_mse": 4.742839678315115e-06,
+      "reconstructed_mse": 5.447300564288385e-06
+    },
+    {
+      "song": "test/Mu - Too Bright/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1259,
+      "degraded_mse": 2.5892649029434995e-05,
+      "reconstructed_mse": 2.629857219530211e-05
+    },
+    {
+      "song": "test/Nerve 9 - Pray For The Rain/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1260,
+      "degraded_mse": 5.9498261021472035e-06,
+      "reconstructed_mse": 6.387535814225887e-06
+    },
+    {
+      "song": "test/PR - Happy Daze/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1261,
+      "degraded_mse": 0.00012980963710973486,
+      "reconstructed_mse": 0.00013331030512977408
+    },
+    {
+      "song": "test/PR - Oh No/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1262,
+      "degraded_mse": 8.625492032050277e-06,
+      "reconstructed_mse": 8.997543038427727e-06
+    },
+    {
+      "song": "test/Punkdisco - Oral Hygiene/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1263,
+      "degraded_mse": 2.0860885722635206e-05,
+      "reconstructed_mse": 2.157472646281634e-05
+    },
+    {
+      "song": "test/Raft Monk - Tiring/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1264,
+      "degraded_mse": 4.240098240912347e-06,
+      "reconstructed_mse": 4.721291686244944e-06
+    },
+    {
+      "song": "test/Sambasevam Shanmugam - Kaathaadi/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1265,
+      "degraded_mse": 3.15349327166389e-07,
+      "reconstructed_mse": 7.97113940599748e-07
+    },
+    {
+      "song": "test/Secretariat - Borderline/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1266,
+      "degraded_mse": 3.229494031295881e-05,
+      "reconstructed_mse": 3.2763151261252355e-05
+    },
+    {
+      "song": "test/Secretariat - Over The Top/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1267,
+      "degraded_mse": 0.0005266793748594319,
+      "reconstructed_mse": 0.0005273005023229371
+    },
+    {
+      "song": "test/Side Effects Project - Sing With Me/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1268,
+      "degraded_mse": 7.980755195486075e-05,
+      "reconstructed_mse": 8.050813269630239e-05
+    },
+    {
+      "song": "test/Signe Jakobsen - What Have You Done To Me/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1269,
+      "degraded_mse": 1.9192385582610015e-05,
+      "reconstructed_mse": 1.997938580387564e-05
+    },
+    {
+      "song": "test/Skelpolu - Resurrection/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1270,
+      "degraded_mse": 3.644573691813429e-05,
+      "reconstructed_mse": 3.6794300085114554e-05
+    },
+    {
+      "song": "test/Speak Softly - Broken Man/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1271,
+      "degraded_mse": 9.279141119136755e-05,
+      "reconstructed_mse": 9.311142407640882e-05
+    },
+    {
+      "song": "test/Speak Softly - Like Horses/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1272,
+      "degraded_mse": 7.691373067786981e-05,
+      "reconstructed_mse": 7.770067795392827e-05
+    },
+    {
+      "song": "test/The Doppler Shift - Atrophy/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1273,
+      "degraded_mse": 3.7813405339323536e-07,
+      "reconstructed_mse": 1.4050026440969164e-06
+    },
+    {
+      "song": "test/The Easton Ellises (Baumi) - SDRNR/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1274,
+      "degraded_mse": 2.5274448217194583e-05,
+      "reconstructed_mse": 2.6658186320278e-05
+    },
+    {
+      "song": "test/The Easton Ellises - Falcon 69/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1275,
+      "degraded_mse": 2.9737819559965686e-05,
+      "reconstructed_mse": 3.0330541051225292e-05
+    },
+    {
+      "song": "test/The Long Wait - Dark Horses/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1276,
+      "degraded_mse": 4.99688131766336e-06,
+      "reconstructed_mse": 5.364619797039405e-06
+    },
+    {
+      "song": "test/The Mountaineering Club - Mallory/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1277,
+      "degraded_mse": 2.3804781721355457e-07,
+      "reconstructed_mse": 7.69092770277654e-07
+    },
+    {
+      "song": "test/The Sunshine Garcia Band - For I Am The Moon/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1278,
+      "degraded_mse": 2.7192188501874296e-05,
+      "reconstructed_mse": 2.7416141604287506e-05
+    },
+    {
+      "song": "test/Timboz - Pony/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1279,
+      "degraded_mse": 6.266034290639078e-05,
+      "reconstructed_mse": 6.338270539613386e-05
+    },
+    {
+      "song": "test/Tom McKenzie - Directions/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1280,
+      "degraded_mse": 6.673674185033184e-06,
+      "reconstructed_mse": 7.288528103058893e-06
+    },
+    {
+      "song": "test/Triviul feat. The Fiend - Widow/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1281,
+      "degraded_mse": 3.43374895885858e-05,
+      "reconstructed_mse": 3.47529797711795e-05
+    },
+    {
+      "song": "test/We Fell From The Sky - Not You/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1282,
+      "degraded_mse": 1.063735332256286e-05,
+      "reconstructed_mse": 1.1885775696003097e-05
+    },
+    {
+      "song": "test/Zeno - Signs/mixture.wav",
+      "offset_seconds": 15,
+      "sampling_seed": 1283,
+      "degraded_mse": 7.330853384415029e-05,
+      "reconstructed_mse": 7.381424588821842e-05
+    }
+  ],
+  "limitations": [
+    "Exploratory finite-sample CLAP-based FAD; not VGGish FAD.",
+    "Only 50 songs in study mode; covariance is rank deficient.",
+    "Test data was previously evaluated; no model tuning in this job.",
+    "Nonoverlapping short-block reconstruction can introduce boundary artifacts.",
+    "Final short block uses reflection padding, removed before embedding.",
+    "Degradation applies the existing ideal frequency cutoff per model block.",
+    "CLAP distance alone does not establish high-frequency fidelity.",
+    "Smoke-mode scores are diagnostic and must not be reported as study results."
+  ]
+}

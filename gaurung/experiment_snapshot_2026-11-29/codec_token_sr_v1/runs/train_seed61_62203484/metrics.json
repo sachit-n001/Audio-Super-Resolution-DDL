@@ -1,0 +1,93 @@
+{
+  "mode": "train",
+  "seed": 61,
+  "updates": 10000,
+  "global_batch": 32,
+  "parameters": 1849600,
+  "best_validation_mse": 7.817436863985543e-05,
+  "training_seconds_excluding_validation": 76.88119762809947,
+  "peak_gpu_gib_including_frozen_codec": 0.21502161026000977,
+  "model_config": {
+    "q": 4,
+    "t": 28,
+    "vocab": 1024,
+    "width": 128,
+    "layers": 4,
+    "heads": 4
+  },
+  "validation_history": [
+    {
+      "step": 1000,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 7.817436863985543e-05,
+      "high_band_mse": 7.817434865244704e-05
+    },
+    {
+      "step": 2000,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 9.03945349666218e-05,
+      "high_band_mse": 9.039451118048501e-05
+    },
+    {
+      "step": 3000,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 8.69697009245484e-05,
+      "high_band_mse": 8.696967872634512e-05
+    },
+    {
+      "step": 4000,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 8.597916351597962e-05,
+      "high_band_mse": 8.597914134043572e-05
+    },
+    {
+      "step": 5000,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 8.453087869573063e-05,
+      "high_band_mse": 8.453085707695737e-05
+    },
+    {
+      "step": 6000,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 8.104697888021496e-05,
+      "high_band_mse": 8.104695784811843e-05
+    },
+    {
+      "step": 7000,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 8.02092847891525e-05,
+      "high_band_mse": 8.020926476619968e-05
+    },
+    {
+      "step": 8000,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 8.176098949358694e-05,
+      "high_band_mse": 8.176096924673236e-05
+    },
+    {
+      "step": 9000,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 8.037891940707092e-05,
+      "high_band_mse": 8.037889872446298e-05
+    },
+    {
+      "step": 10000,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 7.844791301746497e-05,
+      "high_band_mse": 7.844789272501399e-05
+    }
+  ],
+  "codec_revision": "c3def8e7185ac8c8efdce6eb8c4a651e487a503e",
+  "torch_version": "2.13.0+cu132",
+  "note": "Token transformer plus frozen EnCodec; low frequencies copied from degraded input."
+}

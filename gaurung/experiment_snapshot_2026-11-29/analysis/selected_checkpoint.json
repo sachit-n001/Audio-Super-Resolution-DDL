@@ -1,0 +1,8 @@
+{
+  "checkpoint": "runs/capacity_62048873_L8_W512_seed46/checkpoint.pt",
+  "validation_mse": 7.445804658345878e-05,
+  "updates": 10000,
+  "selection_source": "runs/capacity_62048873_L8_W512_seed46/metrics.json",
+  "selection_rule": "Lowest recorded aggregate validation waveform MSE",
+  "test_data_used_for_selection": false
+}

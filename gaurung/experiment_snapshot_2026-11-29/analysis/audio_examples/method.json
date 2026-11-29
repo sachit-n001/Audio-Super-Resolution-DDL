@@ -1,0 +1,10 @@
+{
+  "scope": "First saved validation clip per run, not the full validation set",
+  "audio": "Saved PCM16 WAV; clipping and quantization may affect metrics",
+  "fft_size": 1024,
+  "hop_samples": 256,
+  "window": "numpy.hanning",
+  "magnitude_floor": 1e-07,
+  "log_spectral_distance": "Mean over frames of RMS magnitude-dB error across bins",
+  "comparison": "Compare runs only when their target clips and tasks match"
+}

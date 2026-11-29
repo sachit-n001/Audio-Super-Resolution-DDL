@@ -1,0 +1,30 @@
+{
+  "mode": "smoke",
+  "seed": 61,
+  "updates": 3,
+  "global_batch": 32,
+  "parameters": 1849600,
+  "best_validation_mse": 7.467356675824097e-05,
+  "training_seconds_excluding_validation": 0.5800678429659456,
+  "peak_gpu_gib_including_frozen_codec": 0.21502161026000977,
+  "model_config": {
+    "q": 4,
+    "t": 28,
+    "vocab": 1024,
+    "width": 128,
+    "layers": 4,
+    "heads": 4
+  },
+  "validation_history": [
+    {
+      "step": 3,
+      "degraded_mse": 7.429735664944531e-05,
+      "codec_copy_projected_mse": 7.467356675824097e-05,
+      "predicted_tokens_projected_mse": 7.467356675824097e-05,
+      "high_band_mse": 7.467354745451824e-05
+    }
+  ],
+  "codec_revision": "c3def8e7185ac8c8efdce6eb8c4a651e487a503e",
+  "torch_version": "2.13.0+cu132",
+  "note": "Token transformer plus frozen EnCodec; low frequencies copied from degraded input."
+}

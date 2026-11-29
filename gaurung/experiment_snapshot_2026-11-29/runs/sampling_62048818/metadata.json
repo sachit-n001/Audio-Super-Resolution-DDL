@@ -1,0 +1,9 @@
+{
+  "checkpoint": "runs/62043192/checkpoint.pt",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch_version": "2.13.0+cu132",
+  "sampling_seed": 1234,
+  "timing_repeats": 3,
+  "sampler": "DDIM_eta0",
+  "note": "All step counts use DDIM; earlier training runs used DDPM."
+}
