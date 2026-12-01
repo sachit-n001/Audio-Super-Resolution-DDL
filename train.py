@@ -24,6 +24,7 @@ def main():
     parser.add_argument("--learning_rate", type=float, default=3e-4)
     parser.add_argument("--num_workers", type=int, default=4)
     parser.add_argument("--max_steps", type=int, default=0)
+    parser.add_argument("--max_val_steps", type=int, default=0)
 
     args = parser.parse_args()
 
@@ -69,7 +70,7 @@ def main():
     )
 
     train_sampler = (
-        DistributedSampler(train_dataset, shuffle=True)
+        DistributedSampler(train_dataset, shuffle=True, drop_last=True)
         if distributed else None
     )
 
@@ -217,7 +218,9 @@ def main():
 
             with torch.no_grad():
 
-                for low, high in val_loader:
+                for val_step, (low, high) in enumerate(val_loader):
+                    if args.max_val_steps > 0 and val_step >= args.max_val_steps:
+                        break
 
                     low = low.to(device)
                     high = high.to(device)

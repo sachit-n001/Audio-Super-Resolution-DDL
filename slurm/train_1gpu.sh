@@ -25,8 +25,9 @@ echo "GPU configuration: 1 GPU"
 
 nvidia-smi
 
-# Monitor GPU utilization every second
-nvidia-smi \
+echo "Allocated GPU: $SLURM_JOB_GPUS"
+
+nvidia-smi -i "$SLURM_JOB_GPUS" \
     --query-gpu=timestamp,index,utilization.gpu,utilization.memory,memory.used,memory.total \
     --format=csv \
     -l 1 > "logs/gpu_1gpu_${SLURM_JOB_ID}.csv" &
