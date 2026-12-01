@@ -15,6 +15,39 @@ LOW_SAMPLES = LOW_SR * SEGMENT_SECONDS
 
 
 def process_song(audio_path, output_dir):
+    # Check whether this song has already been fully processed
+    song_name = audio_path.parent.name
+    song_dir = output_dir / song_name
+
+    audio_info = sf.info(audio_path)
+    expected_segments = audio_info.frames // HIGH_SAMPLES
+
+    existing_segments = sorted(song_dir.glob("segment_*.npz"))
+
+    if expected_segments > 0 and len(existing_segments) == expected_segments:
+        complete = True
+
+        for i, segment_path in enumerate(existing_segments):
+            if segment_path.name != f"segment_{i:05d}.npz":
+                complete = False
+                break
+
+            try:
+                with np.load(segment_path) as data:
+                    if (
+                        data["low"].shape != (LOW_SAMPLES,)
+                        or data["high"].shape != (HIGH_SAMPLES,)
+                    ):
+                        complete = False
+                        break
+            except Exception:
+                complete = False
+                break
+
+        if complete:
+            print(f"{song_name}: {expected_segments} segments (skipped)")
+            return expected_segments
+
     # Load original high-resolution audio
     audio, sample_rate = sf.read(
         audio_path, dtype="float32", always_2d=True
