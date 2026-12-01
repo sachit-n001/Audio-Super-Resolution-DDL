@@ -1,6 +1,0 @@
-{
-  "checkpoint": "/pscratch/sd/g/gsv20/audio-super-resolution/codec_token_sr_v1/runs/train_seed63_62203335/checkpoint.pt",
-  "criterion": "lowest validation waveform MSE across seeds/checkpoints",
-  "checkpoint_sha256": "441fd709f179f76e50d0aaebaa700afa9c1a9eb417763da95c9ca640ee3bc51a",
-  "test_data_used_for_selection": false
-}
