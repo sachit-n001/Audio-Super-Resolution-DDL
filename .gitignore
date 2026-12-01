@@ -233,3 +233,6 @@ __marimo__/
 *.pt
 *.pth
 *.ckpt
+
+# Slurm job logs
+/logs/
