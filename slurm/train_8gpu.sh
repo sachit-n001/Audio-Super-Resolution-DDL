@@ -7,7 +7,7 @@
 #SBATCH --ntasks-per-node=1
 #SBATCH -c 128
 #SBATCH --gpus-per-node=4
-#SBATCH -t 01:00:00
+#SBATCH -t 02:00:00
 #SBATCH -o logs/train_8gpu_%j.out
 #SBATCH -e logs/train_8gpu_%j.err
 

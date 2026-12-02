@@ -7,7 +7,7 @@
 #SBATCH -n 1
 #SBATCH -c 32
 #SBATCH --gpus=1
-#SBATCH -t 01:00:00
+#SBATCH -t 02:00:00
 #SBATCH -o logs/train_1gpu_%j.out
 #SBATCH -e logs/train_1gpu_%j.err
 
