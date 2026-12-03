@@ -132,6 +132,7 @@ def main():
     parser.add_argument("--job_1gpu", required=True)
     parser.add_argument("--job_4gpu", required=True)
     parser.add_argument("--job_8gpu", required=True)
+    parser.add_argument("--benchmark_1gpu", default=None)
 
     parser.add_argument(
         "--out_dir",
@@ -246,6 +247,67 @@ def main():
             filename,
             output_dir
         )
+
+    # Separate single-GPU utilization benchmark
+    if args.benchmark_1gpu:
+
+        benchmark_path = (
+            log_dir /
+            f"gpu_benchmark_1gpu_{args.benchmark_1gpu}.csv"
+        )
+
+        benchmark_util = parse_gpu_utilization([benchmark_path])
+
+        values = [
+            benchmark_util,
+            results[4]["utilization"],
+            results[8]["utilization"]
+        ]
+
+        plt.figure(figsize=(9, 5))
+
+        bars = plt.bar(
+            ["1 GPU (1 epoch)", "4 GPUs (10 epochs)",
+             "8 GPUs (10 epochs)"],
+            values
+        )
+
+        for bar, value in zip(bars, values):
+            plt.text(
+                bar.get_x() + bar.get_width() / 2,
+                bar.get_height(),
+                f"{value:.2f}%",
+                ha="center",
+                va="bottom"
+            )
+
+        plt.title("Average Logged GPU Utilization")
+        plt.ylabel("GPU utilization (%)")
+        plt.ylim(0, 100)
+        plt.grid(axis="y", alpha=0.3)
+        plt.tight_layout()
+        plt.savefig(output_dir / "gpu_utilization.png", dpi=200)
+        plt.close()
+
+        with (output_dir / "utilization_summary.csv").open(
+            "w", newline=""
+        ) as file:
+            writer = csv.writer(file)
+            writer.writerow([
+                "GPU Count", "Epochs", "Job ID",
+                "Average GPU Utilization (%)"
+            ])
+            writer.writerow([
+                1, 1, args.benchmark_1gpu, benchmark_util
+            ])
+            writer.writerow([
+                4, 10, args.job_4gpu, results[4]["utilization"]
+            ])
+            writer.writerow([
+                8, 10, args.job_8gpu, results[8]["utilization"]
+            ])
+
+        print(f"1-GPU benchmark utilization: {benchmark_util:.2f}%")
 
     # Training and validation loss curves
     for loss_type in ["train_loss", "val_loss"]:
