@@ -1,5 +1,0 @@
-Evaluated samples: 100
-Baseline MAE: 0.019995
-Model MAE: 0.010450
-Baseline spectral distance: 16.9133 dB
-Model spectral distance: 20.6312 dB
